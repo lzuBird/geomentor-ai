@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,420
+A quiz score tells a geography student how many answers were
+right.
+
+2
+00:00:05,500 --> 00:00:10,420
+It rarely tells them which concept to work on next.
+
+3
+00:00:10,500 --> 00:00:16,420
+GeoMentor connects twenty-one skills across seven disciplines
+in a bilingual knowledge map.
+
+4
+00:00:16,500 --> 00:00:22,920
+The placement check samples each discipline. I will submit
+scripted answers in a fresh browser profile.
+
+5
+00:00:23,000 --> 00:00:29,920
+This correct answer updates the contour skill from thirty to
+sixty-three percent estimated mastery.
+
+6
+00:00:30,000 --> 00:00:36,920
+An incorrect population density answer takes its estimate from
+thirty to sixteen percent.
+
+7
+00:00:37,000 --> 00:00:43,920
+Difficulty changes the chance of guessing or slipping, and
+repeated items carry less evidence.
+
+8
+00:00:44,000 --> 00:00:49,920
+The remaining answers complete the diagnostic and give an
+initial estimate for each sampled skill.
+
+9
+00:00:50,000 --> 00:00:56,920
+The review plan names recent errors, priority topics, and
+prerequisites that guide the next question.
+
+10
+00:00:57,000 --> 00:01:02,920
+In the terrain lab, increasing relief changes both the contours
+and the measured slope.
+
+11
+00:01:03,000 --> 00:01:09,920
+Here, red and near-infrared reflectance drive a live vegetation
+index calculation.
+
+12
+00:01:10,000 --> 00:01:16,920
+With red at 0.20 and near infrared at 0.60, NDVI is 0.50.
+
+13
+00:01:17,000 --> 00:01:23,920
+The study assistant retrieves an existing lesson, including its
+formula and a worked example.
+
+14
+00:01:24,000 --> 00:01:30,920
+The report combines actual answers from this run, skill
+estimates, and a review schedule.
+
+15
+00:01:31,000 --> 00:01:37,920
+You can export an HTML report. The app runs offline and stores
+answers in this browser.
+
+16
+00:01:38,000 --> 00:01:45,920
+The Bayesian parameters are assumptions. The estimates have yet
+to be calibrated or validated in classrooms.
+
+17
+00:01:46,000 --> 00:01:52,920
+GeoMentor makes it possible to inspect a learning decision,
+then test the underlying geography.
+
